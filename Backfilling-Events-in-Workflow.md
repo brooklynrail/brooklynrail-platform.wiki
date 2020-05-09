@@ -168,4 +168,4 @@ For this step, you'll want to have [StackEdit open](https://stackedit.io/app#) i
 ## :memo: Publish
 1. Click the arrow next to the blue publish button
 1. Select "Publish now"
-
+1. ⏱️ It will take `~1min` for your change to be live on https://brooklynrail.org/events-beta/
