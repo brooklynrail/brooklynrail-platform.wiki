@@ -1,5 +1,5 @@
 
-_🚨**NOTE:** Do not share passwords for editing the Brooklyn Rail site_
+🚨**NOTE:** Do not share passwords for editing the Brooklyn Rail site
 
 **To edit in Workflow, log in https://brooklynrail.netlify.app/workflow** ([get a login here](https://github.com/brooklynrail/brooklynrail-platform/wiki/Getting-access-to-Workflow)) 👈👈
 
@@ -46,6 +46,9 @@ Please make sure to 👀look closely at the directions below and 🤚let us know
 🚨**Do not add HTML to any of these fields.**
 - 🗒️If you need to _italicize_ a word, use underscores around the word, like `_this_`.
 - 🗒️If you need to **bold** a word, use two asterisks around the word, like `**this**`.
+
+![image](https://user-images.githubusercontent.com/395641/81478144-61a78f00-91e9-11ea-8851-544adcaa7851.png)
+
 
 These are the fields that we will need to produce an event.
 `TKTK` is placeholder text for helper copy that we can add-in.
