@@ -1,4 +1,4 @@
-_**NOTE:** Do not share passwords for editing the Brooklyn Rail site_
+:warning: _**NOTE:** Do not share passwords for editing the Brooklyn Rail site_
 
 **To get access**, you'll need to send a message to `@jeremy` in the [#platform channel in Slack](https://brooklynrail.slack.com/archives/C8WNE9K09/) that says,
 ```
@@ -17,4 +17,6 @@ _**NOTE:** Do not share passwords for editing the Brooklyn Rail site_
 
 **After clicking on the confirmation link,**
 1. **Go to https://brooklynrail.netlify.app/workflow** 👈👈👈👈👈
-1. Log in with your new username + password
+1. Log in with your new username + password. You should see
+
+![image](https://user-images.githubusercontent.com/395641/81471863-2ba2e480-91c2-11ea-8de1-a93ac3733386.png)
