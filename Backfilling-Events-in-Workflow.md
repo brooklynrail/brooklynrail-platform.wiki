@@ -7,7 +7,7 @@
 
 ## Backfilling events
 We are going to backfill our past New Social Environment events so that we can have a listing of all the events and the videos for each of the events for the archive.
- 
+
 💻**Before we begin backfilling an event,** open <u>this page</u> in a window all by itself. We are going to be opening a lot of tabs, and it is essential that you only have the tabs open that you need to backfill this single event.
 
 #### Tab 1: This wiki page
@@ -30,7 +30,7 @@ This is the page you are on now.
 #### Tab 5: BR YouTube Playlist
 1. Open https://www.youtube.com/playlist?list=PLmQDwVpMadcLGDOX9VN3sGTh2VYT4RJGY
 
-#### Tab 6: Open StackEdit 
+#### Tab 6: Open StackEdit
 This is a markdown editor that you might need.
 1. Open https://stackedit.io/
 2. Click on "Start Writing"
@@ -40,7 +40,7 @@ This is a markdown editor that you might need.
 
 # Create a "New Event"
 
-:warning: **NOTE:** There are a few things that are different about the copy for our events in the new system. 
+:warning: **NOTE:** There are a few things that are different about the copy for our events in the new system.
 Please make sure to 👀look closely at the directions below and 🤚let us know if there are things we should fix.
 
 🚨**Do not add HTML to any of these fields.**
@@ -59,10 +59,11 @@ By default, it should say "The New Social Environment". It will be replaced out 
 
 
 ## :memo: Event Title (required)
-Titles should be `NAME_NAME with NAME_NAME`.
+Titles should be `NAME_NAME with NAME_NAME`
 ```
 Dorothea Rockburne with Phyllis Tuchman
 ```
+Do not put names in all caps, and do not make them bold.
 
 
 ## :memo: Deck
@@ -74,18 +75,20 @@ A one-sentence description that does not repeat the headline.
 ```
 Artist Dorothea Rockburne and writer, curator Phyllis Tuchman discuss creative life in the context of our new social reality.
 ```
+Do not put names in all caps, and do not make them bold.
 
-## :memo: Event Host 
+
+## :memo: Event Host
 At the moment, the "host" is an organization, not the individual who is in the talk.
 
 This should always be "The Brooklyn Rail" unless another organization is hosting, _(e.g. Metabolic Studio)_
 
-## :memo: Event Organizer 
+## :memo: Event Organizer
 The "organizer" is most always going to be "The Brooklyn Rail", even when the host is set to someone else.
 
 _Maybe it should be changed to "Producer"_
 
-## :memo: Event Sponsor 
+## :memo: Event Sponsor
 Leave this empty if there is no sponsor. It is not possible to link this to a website at this time. _(coming soon)_
 
 ## :memo: Registration URL
@@ -110,7 +113,7 @@ By default, it should be `PLmQDwVpMadcLGDOX9VN3sGTh2VYT4RJGY`. Do not change thi
 Note: This is the `list=` value in the YouTube playlist URL `https://www.youtube.com/playlist?list=PLmQDwVpMadcLGDOX9VN3sGTh2VYT4RJGY`
 
 ## :memo: Start Time
-Edit the event start date and time here to reflect the start time of the event (eastern time). 
+Edit the event start date and time here to reflect the start time of the event (eastern time).
 
 Format: `YEAR-MO-DAY HR:MIN` — months, days, hours, and minutes should all use leading zeros when single digits. Time is a 24hr clock.
 
@@ -144,11 +147,11 @@ For our Rail New Social Environment talks, this is most likely a drawing or phot
 **To add a second featured image,**
 1. click "Add Featured Image"
 1. in the "Media" field, select the filename of the image you'd like to add to this.
-1. drag the 'media' fields to order the priority. The topmost featured image is the one we're using _(at the moment)_. 
+1. drag the 'media' fields to order the priority. The topmost featured image is the one we're using _(at the moment)_.
 
 ## :memo: Event Copy
 This is the body copy for the event that tells the reader more about the people who will be in the talk.
- 
+
 🚨**NOTE: Do not use HTML in this field.** This uses markdown. When editing, there are two views for the text you'll be editing:
 - Rich text
 - Markdown — think of this as a simplified HTML
