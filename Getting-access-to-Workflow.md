@@ -1,4 +1,9 @@
-:warning: _**NOTE:** Do not share passwords for editing the Brooklyn Rail site_
+
+🚨**NOTE:** Do not share passwords for editing the Brooklyn Rail site
+
+**To edit in Workflow, log in https://brooklynrail.netlify.app/workflow** ([get a login here](https://github.com/brooklynrail/brooklynrail-platform/wiki/Getting-access-to-Workflow)) 👈👈
+
+---
 
 
 ## 1. Sign up for a GitHub account
