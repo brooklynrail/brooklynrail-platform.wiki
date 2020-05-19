@@ -19,7 +19,7 @@ In Workflow, we will add each image as a separate piece of content _(outside of 
 
 Here is a breakdown of what we should be adding for each image.
 
-### Image file
+### Upload an Image File
 🚨 **NOTE — there are a few issues with uploading images**, so here are a few things you'll want to be mindful of when uploading images.
 
 1. **Make sure that the filename contains the title or subject of the image**. Someone should be able to scan a list of image files and pick out the one you're uploading. For example, `stanley-whitney.jpg` is more clear than `SW-exterior_gagosian-1.jpg`). This will help to keep the archive more organized in the long run.
@@ -34,3 +34,17 @@ Here is a breakdown of what we should be adding for each image.
 💡[Here's how you can edit the names of files in bulk on your computer »](https://www.macrumors.com/how-to/batch-rename-files-in-macos/)
 
 1. **Filenames should be all lowercase with no spaces or special characters.** The uploader should correct for this, but this is a good practice no matter what.
+
+### Image Title
+The image title is a descriptive name or title of the image. 
+```
+Stanley Whitney, portrait
+```
+
+### Image Alt
+
+This is the text that visually impaired people will encounter when using a screen reader. Be colorful and descriptive when writing this image to the point of being poetic. Put yourself in the shoes of someone who can't see this image and imagine what would they like to know most about it.
+
+```
+A pencil drawing of the artist Stanley Whitney on an off-white background, by Rail publisher Phong Bui
+```
