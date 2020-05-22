@@ -3,6 +3,8 @@
 
 **To edit in Workflow, log in https://brooklynrail.netlify.app/workflow** ([get a login here](https://github.com/brooklynrail/brooklynrail-platform/wiki/Getting-access-to-Workflow)) 👈👈
 
+---
+
 **People** are all the authors, artists, writers, critics, poets, filmmakers, photographers, dancers, musicians, etc... that encounter the Rail in one way or another.
 
 ## Adding People
