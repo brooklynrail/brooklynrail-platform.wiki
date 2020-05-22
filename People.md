@@ -12,9 +12,8 @@
 To add a new person, go to ["People"](https://brooklynrail.netlify.app/workflow/#/collections/people) in Workflow and add a "New Person".
 
 ### Display Name (required)
-The Display Name is how a person will be named when published in the Rail.
+The Display Name is how a person will be named when published in the Rail. This is the name that will appear as the byline, which could be different from the First Name and Last name in a wide variety of ways. Here is an example.
 
-This could be different from the First Name and Last name in a wide variety of ways. Here is an example.
 ```
 Dr. Charles Schultz
 ```
@@ -36,7 +35,7 @@ The best approximation of the person's last name. Leave blank if needed.
 If this person has provided us with their pronoun(s), we can add them here and they'll be displayed alongside their name on the site. Leave it blank if we did not get it directly from the person. Learn more at [http://mypronouns.org](http://mypronouns.org)
 
 ### Short Bio
-There is a 240 character limit on short bios.
+There is a 240 character limit on short bios. Do not use the person's name in the short bio.
 
 ### Email
 If used, it will be assumed that it's safe to publish.
